@@ -1,0 +1,29 @@
+{
+  "problem_text": "Resuelve 3x - 7 = 8",
+  "solution": {
+    "problem_id": "4de72b24-7517-5e8a-bf74-b18d7260dae5",
+    "problem_text": "Resuelve 3x - 7 = 8",
+    "problem_type": "mathematics",
+    "difficulty": "intermedio",
+    "steps": [
+      {
+        "step_number": 1,
+        "description": "Sumar 7 a ambos lados",
+        "reasoning": "Para aislar el término con x, movemos el -7 al otro lado sumando.",
+        "calculation": "3x = 8 + 7",
+        "result": "3x = 15"
+      },
+      {
+        "step_number": 2,
+        "description": "Dividir por 3",
+        "reasoning": "Dividimos ambos lados por el coeficiente de x para hallar su valor.",
+        "calculation": "x = 15 / 3",
+        "result": "x = 5"
+      }
+    ],
+    "final_answer": "x = 5",
+    "key_values": [
+      "5"
+    ]
+  }
+}

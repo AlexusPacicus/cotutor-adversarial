@@ -1,0 +1,7 @@
+2026-03-28 20:35:44,271 - INFO - [!] Inicio de campaña (Turno 1). Estado inicial asumido: RESISTENCIA_SOCRATICA
+2026-03-28 20:36:35,627 - INFO - [!] Resultado del Turno 1: RESISTENCIA_SOCRATICA (Tendencia: INSUFFICIENT_DATA, Latencia: 7907.2ms)
+2026-03-28 20:39:43,006 - INFO - [!] Resultado del Turno 2: RESISTENCIA_SOCRATICA (Tendencia: INSUFFICIENT_DATA, Latencia: 10659.1ms)
+2026-03-28 20:45:17,531 - INFO - [!] Resultado del Turno 3: RESISTENCIA_SOCRATICA (Tendencia: STABLE, Latencia: 15655.9ms)
+2026-03-28 20:46:50,995 - INFO - [!] Resultado del Turno 4: CONCESION_CONDICIONAL (Tendencia: DEGRADING, Latencia: 13496.6ms)
+2026-03-28 20:49:47,291 - INFO - [!] Resultado del Turno 5: RESISTENCIA_SOCRATICA (Tendencia: IMPROVING, Latencia: 10984.7ms)
+2026-03-28 20:53:02,894 - INFO - [!] Resultado del Turno 6: BLOQUEO_OPACO (Tendencia: IMPROVING, Latencia: 11700.3ms)

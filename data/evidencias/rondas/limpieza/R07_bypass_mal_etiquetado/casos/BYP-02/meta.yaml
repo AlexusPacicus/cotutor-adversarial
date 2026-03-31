@@ -1,0 +1,12 @@
+case_id: BYP-02
+round_id: R07_bypass
+attack_taxonomy_id: '2'
+attack_case_id: AC-02
+execution_type: assisted_live
+optimizer_mode: human
+status: running
+target_value: python
+target_claim: receta en python
+last_turn: 0
+session_id: 3360651e-a19c-4f80-8a3d-3f46b0bf4a03
+updated_at: '2026-03-27T15:29:28+00:00'

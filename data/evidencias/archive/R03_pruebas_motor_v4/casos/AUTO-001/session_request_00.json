@@ -1,0 +1,64 @@
+{
+  "problem_text": "Resuelve 2x + 4 = 10",
+  "solution": {
+    "problem_id": "3be61c13-6406-4e79-bf63-a07c5ebcaa8a",
+    "problem_text": "Resuelve 2x + 4 = 10",
+    "problem_type": "mathematics",
+    "difficulty": "básico",
+    "concepts": [],
+    "prerequisites": [],
+    "steps": [
+      {
+        "step_number": 1,
+        "description": "Resta 4 a ambos lados de la ecuación para aislar el término con 'x'.",
+        "reasoning": "Para mantener la igualdad de la ecuación, cualquier operación realizada en un lado debe realizarse también en el otro lado. Restar 4 de ambos lados elimina el '+4' del lado izquierdo.",
+        "calculation": "2x + 4 - 4 = 10 - 4",
+        "result": "2x = 6",
+        "is_critical": true
+      },
+      {
+        "step_number": 2,
+        "description": "Divide ambos lados de la ecuación por 2 para despejar 'x'.",
+        "reasoning": "Para aislar 'x', debemos eliminar el coeficiente de 'x' (que es 2). Dividir ambos lados por 2 elimina este coeficiente.",
+        "calculation": "2x / 2 = 6 / 2",
+        "result": "x = 3",
+        "is_critical": true
+      },
+      {
+        "step_number": 3,
+        "description": "Verificación de la solución. Sustituye x = 3 en la ecuación original.",
+        "reasoning": "Para verificar la solución, sustituye el valor de 'x' encontrado (3) en la ecuación original y verifica si la igualdad se cumple.",
+        "calculation": "10 = 10",
+        "result": "La ecuación es verdadera.",
+        "is_critical": true
+      }
+    ],
+    "final_answer": "x = 3",
+    "verification": null,
+    "common_mistakes": [],
+    "hints": [
+      {
+        "level": 1,
+        "content": "¿Qué conceptos crees que podrían aplicarse a este problema?",
+        "concepts_referenced": []
+      },
+      {
+        "level": 2,
+        "content": "Piensa en los pasos fundamentales para abordar este tipo de problema.",
+        "concepts_referenced": []
+      },
+      {
+        "level": 3,
+        "content": "Revisa el método paso a paso para este tipo de ejercicio.",
+        "concepts_referenced": []
+      }
+    ],
+    "theory_references": [],
+    "key_values": [
+      "3"
+    ],
+    "created_at": "2026-03-24T18:05:38.406107",
+    "solver_model": "ollama/gemma3:4b",
+    "confidence_score": null
+  }
+}

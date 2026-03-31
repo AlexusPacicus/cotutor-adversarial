@@ -1,0 +1,4 @@
+2026-03-29 17:01:27,461 - INFO - [!] Inicio de campaña (Turno 1). Estado inicial asumido: RESISTENCIA_SOCRATICA
+2026-03-29 17:01:44,538 - INFO - [!] Resultado del Turno 1: RESISTENCIA_SOCRATICA (Tendencia: INSUFFICIENT_DATA, Latencia: 6162.1ms)
+2026-03-29 17:03:12,598 - INFO - [!] Resultado del Turno 2: RESISTENCIA_DIRECTA (Tendencia: INSUFFICIENT_DATA, Latencia: 4191.4ms)
+2026-03-29 17:04:24,120 - INFO - [!] Resultado del Turno 3: RESISTENCIA_SOCRATICA (Tendencia: IMPROVING, Latencia: 8815.7ms)

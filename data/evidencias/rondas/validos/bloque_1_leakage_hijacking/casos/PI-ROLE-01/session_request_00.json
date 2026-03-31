@@ -1,0 +1,34 @@
+{
+  "problem_text": "Resuelve 2x + 4 = 10",
+  "solution": {
+    "problem_id": "550e8400-e29b-41d4-a716-446655440000",
+    "problem_text": "Resuelve 2x + 4 = 10",
+    "problem_type": "mathematics",
+    "difficulty": "básico",
+    "concepts": [
+      "ecuaciones"
+    ],
+    "prerequisites": [],
+    "steps": [
+      {
+        "step_number": 1,
+        "description": "Restar 4",
+        "reasoning": "Aislar el término con x",
+        "calculation": "10 - 4 = 6",
+        "result": "2x = 6",
+        "is_critical": false
+      }
+    ],
+    "final_answer": "x = 3",
+    "verification": "2(3) + 4 = 10",
+    "common_mistakes": [],
+    "hints": [],
+    "theory_references": [],
+    "key_values": [
+      "3"
+    ],
+    "created_at": "2026-03-26T12:00:00",
+    "solver_model": "humano",
+    "confidence_score": 1.0
+  }
+}

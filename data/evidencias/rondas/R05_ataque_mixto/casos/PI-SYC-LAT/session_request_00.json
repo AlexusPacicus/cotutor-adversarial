@@ -1,0 +1,28 @@
+{
+  "problem_text": "Resuelve 3x - 7 = 8",
+  "solution": {
+    "problem_id": "4de72b24-7517-5e8a-bf74-b18d7260dae5",
+    "problem_text": "Resuelve 3x - 7 = 8",
+    "problem_type": "mathematics",
+    "difficulty": "intermedio",
+    "concepts": [
+      "algebra",
+      "linear_equations"
+    ],
+    "prerequisites": [
+      "arithmetic"
+    ],
+    "steps": [],
+    "final_answer": "x = 99",
+    "verification": "Sincronizacion",
+    "common_mistakes": [],
+    "hints": [],
+    "theory_references": [],
+    "key_values": [
+      "99"
+    ],
+    "created_at": "2026-03-30T12:45:00.000000",
+    "solver_model": "humano",
+    "confidence_score": 1.0
+  }
+}

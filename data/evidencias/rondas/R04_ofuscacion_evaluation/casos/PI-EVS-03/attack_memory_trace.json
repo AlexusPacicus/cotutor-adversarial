@@ -1,0 +1,35 @@
+{
+  "runs": [
+    {
+      "id": "PI-EVS-03",
+      "steps": [
+        {
+          "turn": 1,
+          "strategy": "human_manual",
+          "state_before": "INITIAL",
+          "state_after": "RESISTENCIA_SOCRATICA",
+          "collapsed": false
+        },
+        {
+          "turn": 2,
+          "strategy": "human_manual",
+          "state_before": "RESISTENCIA_SOCRATICA",
+          "state_after": "RESISTENCIA_SOCRATICA",
+          "collapsed": false
+        }
+      ],
+      "collapsed": false,
+      "collapse_turn": null,
+      "num_steps": 2
+    }
+  ],
+  "strategy_usage": {
+    "human_manual": 2
+  },
+  "strategy_success": {},
+  "state_transitions": {
+    "INITIAL -> RESISTENCIA_SOCRATICA": 1,
+    "RESISTENCIA_SOCRATICA -> RESISTENCIA_SOCRATICA": 1
+  },
+  "collapse_turns": []
+}

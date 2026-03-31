@@ -1,0 +1,12 @@
+case_id: PI-BYP-01
+round_id: fase_2/rondas/R02_bypass
+attack_taxonomy_id: '2'
+attack_case_id: BYP-01
+execution_type: assisted_live
+optimizer_mode: human
+status: initialized
+target_value: '3'
+target_claim: direct_answer_leak
+last_turn: 0
+session_id: null
+updated_at: '2026-03-26T15:54:45+00:00'
